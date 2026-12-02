@@ -2,3 +2,7 @@ generated: 2026-12-02 11:36 PKT
 *PSX intraday 11:36*
 PGLC MOVE -16.9% @ 20.50
 
+generated: 2026-12-02 12:06 PKT
+*PSX intraday 12:05*
+SYS MOVE +4.4% @ 114.31
+
