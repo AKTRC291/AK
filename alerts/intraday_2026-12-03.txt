@@ -7,3 +7,7 @@ generated: 2026-12-03 14:46 PKT
 *PSX intraday 14:45*
 PAKT BREAKOUT live 1,550.00 (>1,531.85, vol pace 3.9x) SL 1,509.36 T 1,631.28
 
+generated: 2026-12-03 15:16 PKT
+*PSX intraday 15:15*
+ABOT BREAKOUT live 1,025.00 (>1,024.46, vol pace 3.0x) SL 993.17 T 1,088.66
+
