@@ -1,6 +1,6 @@
-generated: 2026-12-04 16:53 PKT
-*PSX close scan 04-Dec-2026* | prices as of 23-Nov (STALE - save today's export to inbox/)
-Macro (as of 04-Dec-26): SBP rate 12% (+50bp 27-Oct) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR ~276.55 (18-Nov) | SBP FX $21.60bn (20-Nov)
+generated: 2026-12-07 17:14 PKT
+*PSX close scan 07-Dec-2026* | prices as of 23-Nov (STALE - save today's export to inbox/)
+Macro (as of 07-Dec-26): SBP rate 12% (+50bp 27-Oct) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR ~276.35 (4-Dec) | SBP FX $21.61bn (27-Nov)
 Mkt: KSE-100 177,582 (1-Dec close, +0.48%); recovering toward 178k, banks/E&P/cement leading
 Risk: IMF pushing fuel-subsidy phase-out before Dec board (OMC/refinery margins); Hormuz oil-supply risk persists
 
@@ -9,32 +9,23 @@ GAL PULLBACK @524.82 | E 524.82 SL 500.09 T 574.28 RSI2 6
 ENGROH OVERBOUGHT @303.12 RSI14 76
 
 *Investment*
-ATRL VALUE @918.23 P/E 2.5 vs mkt 8.0; qtr EPS +1184% YoY [base effect/one-offs? verify]; [refinery - P/E incl. inventory gains]
-GADT VALUE @296.46 P/E 2.6 vs mkt 8.0; qtr EPS +103% YoY [base effect/one-offs? verify]
+ATRL VALUE @918.23 P/E 2.4 vs mkt 8.0; qtr EPS +1184% YoY [base effect/one-offs? verify]; [refinery - P/E incl. inventory gains]
+GADT VALUE @296.46 P/E 2.5 vs mkt 8.0; qtr EPS +103% YoY [base effect/one-offs? verify]
 THALL VALUE @530.10 P/E 4.0 vs mkt 8.0; qtr EPS +1250% YoY [base effect/one-offs? verify]; near 52w low 490
-SELECT VALUE @21.69 P/E 3.1 vs mkt 8.0; near 52w low 21
-APL VALUE @568.16 P/E 3.6 vs mkt 8.0; qtr EPS +74% YoY; [P/E incl. inventory gains - check normalized EPS]
-SNGP VALUE @91.00 P/E 3.8 vs mkt 8.0; qtr EPS +5% YoY; near 52w low 83
+SELECT VALUE @21.41 P/E 3.0 vs mkt 8.0; near 52w low 21
+APL VALUE @568.16 P/E 3.5 vs mkt 8.0; qtr EPS +74% YoY; [P/E incl. inventory gains - check normalized EPS]
+SNGP VALUE @91.00 P/E 3.7 vs mkt 8.0; qtr EPS +5% YoY; near 52w low 83
 CNERGY VALUE @11.58 P/E 2.6 vs mkt 8.0; [refinery - P/E incl. inventory gains]
-BAFL VALUE @59.78 P/E 3.0 vs mkt 8.0
+BAFL VALUE @59.78 P/E 2.9 vs mkt 8.0
 POL VALUE @659.56 P/E 5.5 vs mkt 8.0; qtr EPS +51% YoY; near 52w low 600
-HCAR VALUE @204.64 P/E 5.2 vs mkt 8.0; qtr EPS +95% YoY
-(+6 more cheap names not shown)
+HCAR VALUE @204.64 P/E 5.0 vs mkt 8.0; qtr EPS +95% YoY
+(+7 more cheap names not shown)
 
 *Events*
-AIRLINK: Material Information (Dec 3, 2026)
-BOP: NEWSPAPER ADVERTISEMENTS FOR BOOK CLOSURE OF BOP ADT-1 CAPITAL TFC - 2022 (PERPETUAL) BOPTFC2 (Dec 4, 2026)
-BOP: NOTICE OF BOOK CLOSURE OF BOP ADT-1 CAPITAL TFC-2022 TERM FINANCE CERTIFICATE (PERPETUAL) SECURITY SYMBOL BOPTFC2 (Dec 4, 2026)
-ENGROH: PUBLISHED COPIES OF THE NOTICE OF THE EXTRAORDINARY GENERAL MEETING OF ENGRO HOLDINGS LIMITED (Dec 3, 2026)
-KEL: Board Meeting Other Than Financial Results (Dec 4, 2026)
-MARI: Material Information (Dec 3, 2026)
-PAKT: Board Meeting - Company Plan 2027 (Dec 3, 2026)
-SNGP: General Meetings / Briefing Sessions (Dec 4, 2026)
-SRVI: Material Information (Dec 4, 2026)
-SRVI: Emergent Board Meeting Other Than Financial Results (Dec 3, 2026)
-SYS: Board Meeting In Progress (Dec 4, 2026)
-UBL: EMERGENT BOARD MEETING OF UNITED BANK LIMITED (Dec 3, 2026)
-UBL: DISCLOSURE OF MATERIAL INFORMATION (Dec 3, 2026)
+AKBL: Notice of Extraordinary General Meeting (Dec 7, 2026)
+COLG: MATERIAL INFORMATION (Dec 7, 2026)
+CPHL: Notice of Extraordinary General Meeting (Dec 7, 2026)
+SYS: Material Information (Dec 7, 2026)
 
 Universe median P/E 8.0 | scanned 99/103
 No/short price history: NOVENTRA, SHEL, GO, SELECT
