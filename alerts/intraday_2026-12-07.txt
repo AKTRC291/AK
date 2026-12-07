@@ -6,3 +6,7 @@ MLCF MOVE -6.1% @ 100.29
 PGLC MOVE -26.7% @ 18.09
 SYS MOVE +5.9% @ 115.94
 
+generated: 2026-12-07 12:14 PKT
+*PSX intraday 12:13*
+OGDC MOVE -4.4% @ 296.95
+
