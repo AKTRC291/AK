@@ -1,3 +1,8 @@
-generated: 2026-12-07 12:14 PKT
-*PSX intraday 12:13*
-OGDC MOVE -4.4% @ 296.95
+generated: 2026-12-08 11:12 PKT
+*PSX intraday 11:11*
+BAFL MOVE -4.7% @ 57.00
+MCB MOVE -4.7% @ 386.00
+MLCF MOVE -4.3% @ 102.16
+OGDC MOVE -4.8% @ 295.82
+PGLC MOVE -25.9% @ 18.28
+SYS MOVE +6.9% @ 117.00
