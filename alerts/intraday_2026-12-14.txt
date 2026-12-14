@@ -7,3 +7,7 @@ PGLC MOVE -27.5% @ 17.88
 BOP MOVE -5.8% @ 29.35
 SYS MOVE +8.4% @ 118.70
 
+generated: 2026-12-14 11:37 PKT
+*PSX intraday 11:34*
+GHGL MOVE -5.3% @ 38.01
+
