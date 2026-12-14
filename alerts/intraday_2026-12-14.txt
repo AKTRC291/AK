@@ -1,0 +1,9 @@
+generated: 2026-12-14 11:09 PKT
+*PSX intraday 11:05*
+COLG MOVE +5.1% @ 1,273.00
+MCB MOVE -4.2% @ 388.19
+OGDC MOVE -6.9% @ 289.20
+PGLC MOVE -27.5% @ 17.88
+BOP MOVE -5.8% @ 29.35
+SYS MOVE +8.4% @ 118.70
+
