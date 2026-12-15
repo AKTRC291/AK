@@ -1,3 +1,3 @@
-Macro (as of 14-Dec-26): SBP rate 12% (+50bp 27-Oct) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.26 (11-Dec) | SBP FX $21.62bn (4-Dec)
-Mkt: KSE-100 170,408 (11-Dec close, -0.09%); week -1.95% (-3,382), ~-4.0% from 177.6k on 1-Dec; banks/E&P selling
-Risk: IMF board cleared 4th EFF review 11-Dec (~$1.2bn inflow); Reko Diq security, UBL UAE ops overhang; Hormuz oil risk
+Macro (as of 15-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.25 (14-Dec) | SBP FX $21.62bn (4-Dec)
+Mkt: KSE-100 170,203 (14-Dec close, -0.12%); 5th down session, ~-4.2% from 177.6k on 1-Dec; banks/E&P weak
+Risk: IMF $1.2bn cleared 11-Dec; SBP hold disappoints rate-cut hopes; Reko Diq security, UBL UAE overhang; Hormuz oil
