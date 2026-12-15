@@ -1,0 +1,9 @@
+generated: 2026-12-15 11:57 PKT
+*PSX intraday 11:55*
+COLG BREAKOUT live 1,307.00 (>1,215.00, vol pace 2.0x) SL 1,260.77 T 1,399.46
+COLG MOVE +8.0% @ 1,307.00
+GHGL MOVE -5.6% @ 37.88
+OGDC MOVE -8.0% @ 285.89
+PGLC MOVE -28.3% @ 17.70
+BOP MOVE -6.2% @ 29.23
+
