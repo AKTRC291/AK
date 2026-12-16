@@ -1,3 +1,4 @@
-generated: 2026-12-16 11:42 PKT
-*PSX intraday 11:41*
-AIRLINK in accumulate zone 100-105 @ 104.95
+generated: 2026-12-16 13:12 PKT
+*PSX intraday 13:11*
+ABOT BREAKOUT live 1,053.89 (>1,024.46, vol pace 2.1x) SL 1,022.06 T 1,117.55
+MARI MOVE -4.3% @ 693.00
