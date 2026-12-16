@@ -1,10 +1,3 @@
-generated: 2026-12-16 11:12 PKT
-*PSX intraday 11:11*
-COLG MOVE +7.3% @ 1,299.00
-GHGL MOVE -5.6% @ 37.90
-MCB MOVE -4.4% @ 387.25
-OGDC MOVE -8.7% @ 283.75
-PGLC MOVE -29.4% @ 17.41
-AIRLINK MOVE -4.7% @ 105.20
-BOP MOVE -5.8% @ 29.34
-SYS MOVE +8.3% @ 118.61
+generated: 2026-12-16 11:42 PKT
+*PSX intraday 11:41*
+AIRLINK in accumulate zone 100-105 @ 104.95

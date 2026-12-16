@@ -9,3 +9,7 @@ AIRLINK MOVE -4.7% @ 105.20
 BOP MOVE -5.8% @ 29.34
 SYS MOVE +8.3% @ 118.61
 
+generated: 2026-12-16 11:42 PKT
+*PSX intraday 11:41*
+AIRLINK in accumulate zone 100-105 @ 104.95
+
