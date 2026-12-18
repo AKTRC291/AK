@@ -1,8 +1,8 @@
-generated: 2026-12-16 11:11 PKT
-*PSX pre-open 16-Dec*
-Macro (as of 16-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.22 (15-Dec) | SBP FX $21.62bn (4-Dec)
-Mkt: KSE-100 170,164 (15-Dec close, -0.02%); flat, holding 170k; ~-4.2% from 177.6k on 1-Dec, -5.6% FYTD
-Risk: Reko Diq security & UBL UAE overhang; daily fuel pricing (HSD -Rs4 16-Dec) = OMC inventory-loss risk; Hormuz oil risk
+generated: 2026-12-18 12:02 PKT
+*PSX pre-open 18-Dec*
+Macro (as of 17-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.21 (16-Dec) | SBP FX $21.62bn (4-Dec)
+Mkt: KSE-100 169,811 (16-Dec close, -0.21%); below 170k on thin volume, weak breadth; SYS/ENGROH/MARI/LUCK/PPL drag
+Risk: IMF $1.2bn received 15-Dec (in 18-Dec reserves); Reko Diq security, UBL UAE overhang; daily fuel pricing; Hormuz
 
 *Breakout watch (within 3% of 20d high)*
 MLCF 106.76 -> trigger >107.27 on 1.5x vol
