@@ -1,3 +1,3 @@
-Macro (as of 18-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.20 (17-Dec) | SBP FX $21.85bn (11-Dec)
-Mkt: KSE-100 168,899 (17-Dec close, -0.54%); 3rd straight loss, low 167,657 intraday; ~-4.9% from 177.6k on 1-Dec
-Risk: Nov current account back in deficit; IMF $1.2bn lands in 18-Dec reserves; Reko Diq security, UBL UAE overhang; Hormuz
+Macro (as of 21-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.17 (18-Dec) | SBP FX $21.85bn (11-Dec)
+Mkt: KSE-100 169,086 (18-Dec close, +0.11%); week -0.78% (-1,322), 2nd weekly loss; AHL: 170k key, 165k downside
+Risk: Hormuz/oil drives near-term; UBL-related US Treasury action hits banks; Reko Diq security; IMF $1.2bn in 18-Dec res.
