@@ -1,8 +1,8 @@
-generated: 2026-12-21 10:19 PKT
-*PSX pre-open 21-Dec*
-Macro (as of 21-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.17 (18-Dec) | SBP FX $21.85bn (11-Dec)
-Mkt: KSE-100 169,086 (18-Dec close, +0.11%); week -0.78% (-1,322), 2nd weekly loss; AHL: 170k key, 165k downside
-Risk: Hormuz/oil drives near-term; UBL-related US Treasury action hits banks; Reko Diq security; IMF $1.2bn in 18-Dec res.
+generated: 2026-12-22 10:56 PKT
+*PSX pre-open 22-Dec*
+Macro (as of 22-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.16 (21-Dec) | SBP FX $21.85bn (11-Dec)
+Mkt: KSE-100 167,273 (21-Dec close, -1.07%); E&P-led sell-off (OGDC/PPL/MARI -395 pts); ~-5.8% from 177.6k on 1-Dec
+Risk: Barrick declares force majeure at Reko Diq (21-Dec) - E&P/OGDC/PPL stake hit; Hormuz/oil (Brent ~$90); UBL overhang
 
 *Breakout watch (within 3% of 20d high)*
 MLCF 106.76 -> trigger >107.27 on 1.5x vol
