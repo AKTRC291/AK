@@ -12,3 +12,7 @@ LUCK MOVE -5.2% @ 407.11
 BOP MOVE -9.6% @ 28.17
 SYS MOVE +4.3% @ 114.18
 
+generated: 2026-12-23 15:03 PKT
+*PSX intraday 15:02*
+PSO MOVE -4.1% @ 343.49
+
