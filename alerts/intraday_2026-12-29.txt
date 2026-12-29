@@ -10,3 +10,7 @@ AIRLINK MOVE -14.2% @ 94.77
 LUCK MOVE -6.2% @ 402.71
 BOP MOVE -12.1% @ 27.39
 
+generated: 2026-12-29 10:44 PKT
+*PSX intraday 10:43*
+SYS MOVE +4.1% @ 113.97
+
