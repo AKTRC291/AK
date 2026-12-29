@@ -1,33 +1,33 @@
-generated: 2026-12-23 16:16 PKT
-*PSX close scan 23-Dec-2026* | prices as of 23-Nov (STALE - save today's export to inbox/)
-Macro (as of 23-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.15 (22-Dec) | SBP FX $21.85bn (11-Dec)
-Mkt: KSE-100 167,508 (22-Dec close, +0.14%); volatile, low 166,378 intraday; ~-5.7% from 177.6k on 1-Dec
-Risk: Reko Diq force majeure (21-Dec) weighs on E&P; Hormuz/oil (Brent ~$90); UBL overhang; 18-Dec reserves (IMF $1.2bn) due
+generated: 2026-12-29 10:16 PKT
+*PSX close scan 29-Dec-2026* | prices as of 23-Nov
+Macro (as of 29-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.10 (28-Dec) | SBP FX $22.55bn (18-Dec)
+Mkt: KSE-100 166,739 (28-Dec, -0.29%); range-bound, thin volume, late selling; ~-6.1% from 177.6k on 1-Dec; 170k to regain
+Risk: Reko Diq force majeure (OGDC/E&P); fuel subsidy ended 20-Dec, petrol Rs305; Dec CPI due early Jan; Hormuz/oil
 
 *Swing (3-10d)*
 GAL PULLBACK @524.82 | E 524.82 SL 500.09 T 574.28 RSI2 6
 ENGROH OVERBOUGHT @303.12 RSI14 76
 
 *Investment*
-ATRL VALUE @918.23 P/E 2.3 vs mkt 7.7; qtr EPS +1184% YoY [base effect/one-offs? verify]; [refinery - P/E incl. inventory gains]
-GADT VALUE @296.46 P/E 2.5 vs mkt 7.7; qtr EPS +103% YoY [base effect/one-offs? verify]
-THALL VALUE @530.10 P/E 3.9 vs mkt 7.7; qtr EPS +1250% YoY [base effect/one-offs? verify]; near 52w low 490
-APL VALUE @568.16 P/E 3.5 vs mkt 7.7; qtr EPS +74% YoY; [P/E incl. inventory gains - check normalized EPS]
-CNERGY VALUE @11.58 P/E 2.4 vs mkt 7.7; [refinery - P/E incl. inventory gains]
-BAFL VALUE @59.78 P/E 2.9 vs mkt 7.7
-SELECT VALUE @22.47 P/E 3.2 vs mkt 7.7
-SNGP VALUE @91.00 P/E 3.4 vs mkt 7.7; qtr EPS +5% YoY
-HCAR VALUE @204.64 P/E 4.8 vs mkt 7.7; qtr EPS +95% YoY
-PSO VALUE @358.15 P/E 5.2 vs mkt 7.7; qtr EPS +172% YoY [base effect/one-offs? verify]; [P/E incl. inventory gains - check normalized EPS]
+ATRL VALUE @918.23 P/E 2.2 vs mkt 7.6; qtr EPS +1184% YoY [base effect/one-offs? verify]; [refinery - P/E incl. inventory gains]
+GADT VALUE @296.46 P/E 2.5 vs mkt 7.6; qtr EPS +103% YoY [base effect/one-offs? verify]
+THALL VALUE @530.10 P/E 4.0 vs mkt 7.6; qtr EPS +1250% YoY [base effect/one-offs? verify]; near 52w low 490
+CNERGY VALUE @11.58 P/E 2.3 vs mkt 7.6; [refinery - P/E incl. inventory gains]
+APL VALUE @568.16 P/E 3.6 vs mkt 7.6; qtr EPS +74% YoY; [P/E incl. inventory gains - check normalized EPS]
+BAFL VALUE @59.78 P/E 2.9 vs mkt 7.6
+SNGP VALUE @91.00 P/E 3.4 vs mkt 7.6; qtr EPS +5% YoY
+HCAR VALUE @204.64 P/E 4.8 vs mkt 7.6; qtr EPS +95% YoY
+SELECT VALUE @24.51 P/E 3.5 vs mkt 7.6
+PSO VALUE @358.15 P/E 5.2 vs mkt 7.6; qtr EPS +172% YoY [base effect/one-offs? verify]; [P/E incl. inventory gains - check normalized EPS]
 (+5 more cheap names not shown)
 
 *Events*
-BAHL: BAHL - Disclosure of Material Information (Dec 22, 2026)
-EFERT: Material Information (Dec 22, 2026)
-FABL: Notice of Extraordinary General Meeting - Faysal Bank Limited (Dec 22, 2026)
-HMB: Material Information (Dec 23, 2026)
-NOVENTRA: Disclosure of Material Information (Dec 23, 2026)
-SSOM: Certified Copy of Resolutions Passed in Extraordinary General Meeting of S.S. Oil Mills Limited (Dec 22, 2026)
+ENGROH: PUBLIC ANNOUNCEMENT FOR BUY-BACK OF SHARES BY ENGRO HOLDINGS LIMITED (Dec 28, 2026)
+JDWS: Notice of Annual General Meeting (Dec 28, 2026)
+SEARL: Board Meeting Other Than Financial Results (Dec 28, 2026)
+TPLRF1: Material Information (Dec 28, 2026)
+TRG: Board Meeting Other Than Financial Results (Dec 28, 2026)
+UBL: EMERGENT BOARD MEETING OF UNITED BANK LIMITED (Dec 28, 2026)
 
-Universe median P/E 7.7 | scanned 99/103
+Universe median P/E 7.6 | scanned 99/103
 No/short price history: NOVENTRA, SHEL, GO, SELECT
