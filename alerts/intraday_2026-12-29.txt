@@ -14,3 +14,8 @@ generated: 2026-12-29 10:44 PKT
 *PSX intraday 10:43*
 SYS MOVE +4.1% @ 113.97
 
+generated: 2026-12-29 13:44 PKT
+*PSX intraday 13:43*
+PAKT BREAKOUT live 1,578.99 (>1,531.85, vol pace 1.8x) SL 1,538.35 T 1,660.27
+PSO MOVE -4.4% @ 342.30
+
