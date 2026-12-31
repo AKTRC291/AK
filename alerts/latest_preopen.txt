@@ -1,8 +1,8 @@
-generated: 2026-12-29 10:13 PKT
-*PSX pre-open 29-Dec*
-Macro (as of 29-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.10 (28-Dec) | SBP FX $22.55bn (18-Dec)
-Mkt: KSE-100 166,739 (28-Dec, -0.29%); range-bound, thin volume, late selling; ~-6.1% from 177.6k on 1-Dec; 170k to regain
-Risk: Reko Diq force majeure (OGDC/E&P); fuel subsidy ended 20-Dec, petrol Rs305; Dec CPI due early Jan; Hormuz/oil
+generated: 2026-12-31 11:34 PKT
+*PSX pre-open 31-Dec*
+Macro (as of 31-Dec-26): SBP rate 12% (held 14-Dec) | Nov CPI 9.74% (Oct 9.61%) | USD/PKR 276.06 (30-Dec) | SBP FX $22.55bn (18-Dec)
+Mkt: KSE-100 167,061 (30-Dec, flat); breadth weak 177/284, vol up to 445m; ~-5.9% from 177.6k on 1-Dec; 170k to regain
+Risk: Reko Diq force majeure (OGDC/E&P); kerb-interbank gap Rs3-6; petrol Rs305; Dec CPI due early Jan; Hormuz/oil
 
 *Breakout watch (within 3% of 20d high)*
 MLCF 106.76 -> trigger >107.27 on 1.5x vol
