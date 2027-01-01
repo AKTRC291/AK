@@ -9,3 +9,5 @@ logs/
 inbox/*
 !inbox/.gitkeep
 converted/
+data/news/raw/
+*.zip
